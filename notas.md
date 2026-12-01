@@ -1,2 +1,2 @@
-﻿# Notas finales del proyecto
+# Notas finales del proyecto
 - Cambio hecho en la rama final
