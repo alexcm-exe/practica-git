@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-﻿# Lista de pendientes (versión A)
-=======
-﻿# Pendientes del proyecto (versión B)
->>>>>>> version-b
+# Lista de pendientes del proyecto
 - Aprender Git
 - Crear mi cuenta de GitHub
 - Tarea a medias (borrador)
