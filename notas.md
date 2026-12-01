@@ -1,2 +1,2 @@
-﻿# Notas de la Práctica 3
-- Control de versiones avanzado
+﻿# Notas finales del proyecto
+- Cambio hecho en la rama final
