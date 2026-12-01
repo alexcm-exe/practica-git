@@ -1,2 +1,2 @@
-﻿# Notas de la Práctica 3
-- Control de versiones avanzado
+﻿# Notas desde la rama conflicto-final
+- Cambio hecho en la rama alterna
